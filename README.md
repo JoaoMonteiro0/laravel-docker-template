@@ -49,7 +49,7 @@ docker run --rm \
   -u "$(id -u):$(id -g)" \
   -v "$PWD:/app" \
   -w /app \
-  laravelsail/php85-composer:latest \
+  composer:2 \
   composer install
 ```
 
